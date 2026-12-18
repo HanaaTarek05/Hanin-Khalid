@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SHARING AND SEARCH TAGS
+       Search engines and link previews read these before any script runs, so
+       they are the one thing to edit here as well as in js/data.js.
+       After publishing, put your full site address in front of
+       assets/og-image.png (twice) so link previews show the picture. -->
+  <title>Hanin Khalid, AI Trainer and AI Data Annotator</title>
+  <meta name="description" content="Portfolio of Hanin Khalid in Cairo, Egypt: prompt writing, research and AI content review, backed by accounting and financial data experience.">
+  <meta name="author" content="Hanin Khalid">
+  <link rel="canonical" href="https://haninkhalid.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://haninkhalid.github.io/">
+  <meta property="og:title" content="Hanin Khalid, AI Trainer and AI Data Annotator">
+  <meta property="og:description" content="Prompt writing, research and AI content review, backed by accounting and financial data experience.">
+  <meta property="og:image" content="https://haninkhalid.github.io/assets/og-image.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_EG">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hanin Khalid, AI Trainer and AI Data Annotator">
+  <meta name="twitter:description" content="Prompt writing, research and AI content review, backed by accounting and financial data experience.">
+  <meta name="twitter:image" content="https://haninkhalid.github.io/assets/og-image.png">
+  <!-- END OF SHARING AND SEARCH TAGS -->
+
+  <meta name="theme-color" content="#010736">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js"></script>
+  <script>
+    /* Apply the saved theme and language before the first paint. */
+    (function () {
+      var s = window.PORTFOLIO.settings, r = document.documentElement, theme, lang;
+      try { theme = localStorage.getItem("theme"); lang = localStorage.getItem("lang"); } catch (e) {}
+      var asked = new URLSearchParams(location.search).get("lang");
+      lang = [asked, lang, s.defaultLanguage].find(function (l) { return s.languages.indexOf(l) > -1; }) || s.languages[0];
+      r.dataset.theme = theme === "light" || theme === "dark" ? theme : s.defaultTheme;
+      r.lang = lang;
+      r.dir = lang === "ar" ? "rtl" : "ltr";
+      r.style.setProperty("--accent-dark", s.accentDark);
+      r.style.setProperty("--accent-light", s.accentLight);
+    })();
+  </script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" id="skip">Skip to content</a>
+  <header class="bar" id="header"></header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="foot" id="footer"></footer>
+  <a class="up" id="up" href="#home"></a>
+  <dialog class="case" id="case" aria-labelledby="case-title"></dialog>
+  <div class="sr" id="live" role="status" aria-live="polite"></div>
+  <noscript><p class="wrap">This site needs JavaScript to show its content.</p></noscript>
+</body>
+</html>
